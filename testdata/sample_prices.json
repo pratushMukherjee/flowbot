@@ -1,0 +1,12 @@
+[
+  {"ticker": "AAPL", "date": "2026-03-20", "open": 176.50, "high": 178.20, "low": 175.80, "close": 177.90, "volume": 48500000},
+  {"ticker": "AAPL", "date": "2026-03-21", "open": 177.90, "high": 179.10, "low": 177.00, "close": 178.50, "volume": 51200000},
+  {"ticker": "AAPL", "date": "2026-03-22", "open": 178.50, "high": 180.30, "low": 178.10, "close": 179.80, "volume": 47800000},
+  {"ticker": "AAPL", "date": "2026-03-23", "open": 179.80, "high": 180.50, "low": 178.20, "close": 178.60, "volume": 52100000},
+  {"ticker": "AAPL", "date": "2026-03-24", "open": 178.60, "high": 179.90, "low": 177.50, "close": 179.20, "volume": 49300000},
+  {"ticker": "AAPL", "date": "2026-03-27", "open": 179.20, "high": 181.00, "low": 178.80, "close": 180.50, "volume": 53700000},
+  {"ticker": "AAPL", "date": "2026-03-28", "open": 180.50, "high": 182.10, "low": 180.00, "close": 181.30, "volume": 50600000},
+  {"ticker": "AAPL", "date": "2026-03-29", "open": 181.30, "high": 181.80, "low": 179.50, "close": 180.10, "volume": 46900000},
+  {"ticker": "AAPL", "date": "2026-03-30", "open": 180.10, "high": 181.50, "low": 179.20, "close": 181.00, "volume": 48200000},
+  {"ticker": "AAPL", "date": "2026-03-31", "open": 181.00, "high": 182.80, "low": 180.50, "close": 182.20, "volume": 55100000}
+]
